@@ -1,0 +1,16 @@
+{
+  "/users": {
+    "target": "http://localhost:8091",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "info",
+    "pathRewrite": { "^/users": "/users" }
+  },
+  "/api": {
+    "target": "http://localhost:8066",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "info",
+    "pathRewrite": { "^/api": "" }
+  }
+}
